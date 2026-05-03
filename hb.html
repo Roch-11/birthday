@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Happy Birthday bby❤️</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(to right, #ff9a9e, #fad0c4);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      color: #fff;
+    }
+
+    .container {
+  text-align: center;
+  background: rgba(0,0,0,0.3);
+  padding: 20px;
+  border-radius: 20px;
+  width: 90%;        /* makes it wider */
+  max-width: 500px;  /* limit for big screens */
+  height: 80vh;      /* taller like phone screen */
+}
+
+    button {
+      margin-top: 20px;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 20px;
+      background: #fff;
+      color: #ff6b81;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    /* Page 2 (chat style) */
+   
+    .chat {
+  display: none;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 10px;
+  overflow-y: auto;   /* enables scrolling */
+  height: 100%;       /* fill container */
+}
+
+    .message {
+  max-width: 75%;
+  padding: 10px;
+  border-radius: 15px;
+  font-size: 14px;
+  word-wrap: break-word; /* prevents overflow */
+}
+
+    .me {
+      background: #ff6b81;
+      align-self: flex-end;
+    }
+
+    .him {
+      background: #ede7e7;
+      color: #333;
+      align-self: flex-start;
+    }
+
+    @keyframes fadeIn {
+      from {opacity: 0; transform: translateY(10px);}
+      to {opacity: 1; transform: translateY(0);}
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Page 1 -->
+  <div class="container" id="page1">
+    <h1>Happy Birthday bbby ❤️😘😘😘😘😍💖💕😇</h1>
+    <p>You mean everything to me 😌</p>
+    <button onclick="goToPage2()">ulla poi msg ah paaru 💌</button>
+  </div>
+
+  <!-- Page 2 -->
+  <div class="container chat" id="page2">
+    <div class="message me"> Many more happy returns of the day bby...luv u so much ..luv u forever and always bby❤️</div>
+    <div class="message me">nee en lyf la vanthathuku nejama na romba kuduthu vachiruken....sathiyama solren engha poi thedunaalum unna pola oru fraud uhhh kedaika maatan😂😂😂 😘</div>
+    <div class="message me">bby na unna intha 2 yrs la neraiya tym hurt panniruken athu ellathukum enna mannichiru plzz...un bby inimae ipdi lam panna maaten theriayma kovathula tha unna kasta paduthirupen ..venunu intentional ah enaikumae kasta padutahla mannichiru enna ..🥲😔🫠 💕</div>
+    <div class="message me">enaikumae unna vittu poghavum maaten unna evan kittaiyum eva kittaiyum vittu kudukavum maaetn ..nane better ah aaghi unna nalla paathupen okva 😄</div>
+     <div class="message me">bby aprm na unaku oru nalla gf ah irupen seekrama unaku oru nalla wife ah irupen 🫣🤫🫢..then bby pona tym nerla en kaiyala letter lam eluthunen but ipo mudiyala distance 😟😭😭....so sry pona tym neraiya panne ippo onnu panna mudiyala ana seekrama unkitta varen aprm nee aasa patta ella vanghi tharen onna irukalam suthalam okva🫡🤗😘😘</div>
+    <div class="message me">na unna evlo luv panren nu unaku puriyathu en lyf ku mela enaku unna tha pudikum rombaa..and once again very very very very hapiest birthday ...enakagha poranthavanae happiest bday da 💖</div>
+    <div class="message me">
+  <img src="photo1.jpg" class="chat-img">
+</div>
+
+<div class="message him">
+  <img src="photo2.jpg" class="chat-img">
+</div>
+ 
+</div>
+
+<div class="message him">
+  <img src="photo2.jpg" class="chat-img">
+</div>
+  </div>
+
+  <script>
+    function goToPage2() {
+      document.getElementById("page1").style.display = "none";
+      document.getElementById("page2").style.display = "flex";
+    }
+  </script>
+
+</body>
+</html>

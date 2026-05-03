@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Happy Birthday bby❤️</title>
+
+  <style>
+    .floating-msgs {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.float-text {
+  position: absolute;
+  bottom: -20px;
+  color: #fff;
+  font-size: 16px;
+  font-weight: bold;
+  animation: floatUp2 5s linear infinite;
+  text-shadow: 0 0 10px rgba(0,0,0,0.5);
+}
+
+@keyframes floatUp2 {
+  0% {
+    transform: translateY(0);
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(-100vh);
+    opacity: 0;
+  }
+}
+    .love-text {
+  position: absolute;
+  bottom: -30px;
+  color: white;
+  font-size: 18px;
+  font-weight: bold;
+  animation: floatText 6s linear infinite;
+  text-shadow: 0 0 10px rgba(0,0,0,0.5);
+}
+
+@keyframes floatText {
+  0% {
+    transform: translateY(0);
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(-100vh);
+    opacity: 0;
+  }
+}
+    .hearts {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.heart {
+  position: absolute;
+  bottom: -20px;
+  font-size: 20px;
+  color: red;
+  animation: floatUp 5s linear infinite;
+}
+
+@keyframes floatUp {
+  0% {
+    transform: translateY(0) scale(1);
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(-100vh) scale(1.5);
+    opacity: 0;
+  }
+}
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(to right, #ff9a9e, #fad0c4);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      color: #fff;
+    }
+
+    .container {
+  text-align: center;
+  background: rgba(0,0,0,0.3);
+  padding: 20px;
+  border-radius: 20px;
+  width: 90%;        /* makes it wider */
+  max-width: 500px;  /* limit for big screens */
+  height: 80vh;      /* taller like phone screen */
+}
+
+    button {
+      margin-top: 20px;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 20px;
+      background: #fff;
+      color: #ff6b81;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    /* Page 2 (chat style) */
+   
+    .chat {
+  display: none;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 10px;
+  overflow-y: auto;   /* enables scrolling */
+  height: 100%;       /* fill container */
+}
+
+    .message {
+  max-width: 75%;
+  padding: 10px;
+  border-radius: 15px;
+  font-size: 14px;
+  word-wrap: break-word; /* prevents overflow */
+}
+
+    .me {
+      background: #ff6b81;
+      align-self: flex-end;
+    }
+
+    .him {
+      background: #ede7e7;
+      color: #333;
+      align-self: flex-start;
+    }
+
+    @keyframes fadeIn {
+      from {opacity: 0; transform: translateY(10px);}
+      to {opacity: 1; transform: translateY(0);}
+    }
+    .cake-page {
+  text-align: center;
+}
+
+.cake {
+  position: relative;
+  margin: 40px auto;
+  width: 120px;
+  height: 120px;
+}
+
+.layer {
+  width: 120px;
+  height: 60px;
+  background: #ff6b81;
+  border-radius: 10px;
+  position: absolute;
+  bottom: 0;
+}
+
+.icing {
+  width: 120px;
+  height: 20px;
+  background: #fff;
+  border-radius: 10px;
+  position: absolute;
+  bottom: 50px;
+}
+
+.candle {
+  width: 10px;
+  height: 30px;
+  background: #fff;
+  position: absolute;
+  bottom: 70px;
+  left: 55px;
+}
+
+.flame {
+  width: 10px;
+  height: 15px;
+  background: orange;
+  border-radius: 50%;
+  position: absolute;
+  top: -15px;
+  animation: flicker 0.3s infinite;
+}
+
+@keyframes flicker {
+  0% { transform: scale(1); }
+  100% { transform: scale(1.2); }
+}
+#confetti {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+  </style>
+<style>
+body {
+  background: linear-gradient(-45deg, #ec2c33, #ca816d, #c7da1b, #b17f42);
+  background-size: 400% 400%;
+  animation: gradientBG 8s ease infinite;
+}
+
+@keyframes gradientBG {
+  0% {background-position: 0% 50%;}
+  50% {background-position: 100% 50%;}
+  100% {background-position: 0% 50%;}
+}
+</style>
+</head>
+
+<body>
+
+  <!-- Page 1 -->
+  <div class="container" id="page1">
+    <h1>Happy Birthday bbby ❤️😘😘😘😘😍💖💕😇</h1>
+    <p>You mean everything to me 😌</p>
+    <button onclick="goToPage2()">click for next page plzz ngha snr 💌</button>
+    <div class="hearts"></div>
+    <div class="hearts"></div>
+  </div>
+
+  <!-- Page 2 -->
+  <div class="container chat" id="page2">
+    <div class="message me"> Many more happy returns of the day bby...luv u so much ..luv u forever and always bby❤️</div>
+    <div class="message me">nee en lyf la vanthathuku nejama na romba kuduthu vachiruken....sathiyama solren engha poi thedunaalum unna pola oru fraud uhhh kedaika maatan😂😂😂 😘</div>
+    <div class="message me">bby na unna intha 2 yrs la neraiya tym hurt panniruken athu ellathukum enna mannichiru plzz...un bby inimae ipdi lam panna maaten theriayma kovathula tha unna kasta paduthirupen ..venunu intentional ah enaikumae kasta padutahla mannichiru enna ..🥲😔🫠 💕</div>
+    <div class="message me">enaikumae unna vittu poghavum maaten unna evan kittaiyum eva kittaiyum vittu kudukavum maaetn ..nane better ah aaghi unna nalla paathupen okva 😄</div>
+    <div class="message me">bby aprm na unaku oru nalla gf ah irupen seekrama unaku oru nalla wife ah irupen 🫣🤫🫢..then bby pona tym nerla en kaiyala letter lam eluthunen but ipo mudiyala distance 😟😭😭....so sry pona tym neraiya panne ippo onnu panna mudiyala ana seekrama unkitta varen aprm nee aasa patta ella vanghi tharen onna irukalam suthalam okva🫡🤗😘😘</div>
+    <div class="message me">bby onnu nalla mind la vachiko na lyf la neraiya per paathuruken pesiruken means normal ah solren ..ana unkita enaku kedaicha comfortness vera oru ponnuta kooda vanthathu illa ..unaku theriyum enaku girls la kooda nambika illa nu avlo bayapduven pesa ..unna paathapo kooda normal ah viten ana pesuna aprm avlo close safe comfort ellamae unta tha frst tym thonuchu ...my one and only nee tha enaku ellame ok va enna vituratha bbby plzzz</div>
+    <div class="message me">na konjo lussu tha apo apo kathuven mathavangha mela kovatha lam unta katiruken..enaku vera yaaru illa pa atha..sry...athuku nuvitutu poiratha</div>
+    <div class="message me">na unna evlo luv panren nu unaku puriyathu en lyf ku mela enaku unna tha pudikum rombaa..and once again very very very very hapiest birthday ...enakagha poranthavanae happiest bday da 💖</div>
+   
+    <div class="message me">
+  <img src="photo1.jpeg" class="chat-img" style="width:200px;">
+</div>
+
+<div class="message him">
+  <img src="photo2.jpeg" class="chat-img" style="width:200px;" >
+</div>
+<div class="message me">
+  <img src="photo3.jpeg" class="chat-img" style="width:200px;">
+</div>
+
+<div class="message him">
+  <img src="photo4.jpeg" class="chat-img" style="width:200px;" >
+</div>
+<div class="message me">
+  <img src="photo5.jpeg" class="chat-img" style="width:200px;">
+</div>
+
+<div class="message him">
+  <img src="photo6.jpeg" class="chat-img" style="width:200px;" >
+</div>
+<div class="message me">
+  <img src="photo7.jpeg" class="chat-img" style="width:200px;">
+</div>
+<div class="floating-msgs"></div>
+<audio id="bg-music" loop>
+  <source src="song.mp4" type="audio/mp4">
+</audio>
+
+
+<div class="message me">
+  🎤 Listen this bbby 💖 <br><br>
+
+  <audio controls style="width: 100%;">
+    <source src="voice.mp3">
+    Your browser does not support audio
+  </audio>
+  
+</div>
+</div>
+
+
+
+  <!-- Page 3-->
+    <div class="container" id="page3"><div class="container cake-page" id="page3" >
+
+  <h2>🎂 Happy Birthday bbby 💖</h2>
+
+  <div class="cake">
+    <div class="layer"></div>
+    <div class="icing"></div>
+    <div class="candle">
+      <div class="flame" id="flame"></div>
+    </div>
+  </div>
+
+  <button onclick="blowCandle()">🎉 Blow Candle</button>
+
+</div>
+
+<div class="container" id="page3" style="display:none; text-align:center;">
+
+  <h1>🎂 Happy Birthday bbby 💖</h1>
+
+  <!-- Real cake image -->
+  <img src="https://cdn.pixabay.com/photo/2016/03/05/19/02/cake-1238014_1280.jpg" 
+       style="width:200px; border-radius:20px; margin:20px 0;">
+
+  <br>
+
+  
+
+  <canvas id="confetti"></canvas>
+
+</div>
+
+</div>
+
+
+
+
+
+
+<script id="n3v7qx">
+  window.addEventListener("click", function () {
+    const audio = document.getElementById("bg-music");
+    audio.muted = false;
+    audio.play();
+  });
+  setInterval(() => {
+  let heart = document.createElement("div");
+  heart.className = "heart";
+  heart.innerText = "❤️";
+
+  heart.style.left = Math.random() * 100 + "vw";
+  heart.style.fontSize = (15 + Math.random() * 20) + "px";
+  heart.style.animationDuration = (3 + Math.random() * 3) + "s";
+
+  document.querySelector(".hearts").appendChild(heart);
+
+  setTimeout(() => {
+    heart.remove();
+  }, 5000);
+}, 300);
+// 💕 Floating names
+setInterval(() => {
+  let text = document.createElement("div");
+  text.className = "love-text";
+  text.innerText = "RithishaKalyan♾️";
+
+  text.style.left = Math.random() * 100 + "vw";
+  text.style.fontSize = (14 + Math.random() * 10) + "px";
+  text.style.animationDuration = (4 + Math.random() * 3) + "s";
+
+  document.querySelector(".hearts").appendChild(text);
+
+  setTimeout(() => {
+    text.remove();
+  }, 6000);
+}, 800);
+
+</script>
+ 
+</div>
+
+
+  <script>
+    function goToPage2() {
+      document.getElementById("page1").style.display = "none";
+      document.getElementById("page2").style.display = "flex";
+    }
+    // 💬 Floating text on page 2
+setInterval(() => {
+  let msg = document.createElement("div");
+  msg.className = "float-text";
+
+  // alternate between texts
+  let texts = ["11:12 💌💫", "🖤luv u bbby 🤍"];
+  msg.innerText = texts[Math.floor(Math.random() * texts.length)];
+
+  msg.style.left = Math.random() * 100 + "vw";
+  msg.style.fontSize = (14 + Math.random() * 10) + "px";
+  msg.style.animationDuration = (3 + Math.random() * 3) + "s";
+
+  document.querySelector("#page2 .floating-msgs").appendChild(msg);
+
+  setTimeout(() => {
+    msg.remove();
+  }, 5000);
+}, 700);
+
+
+  </script>
+  
+<script>
+window.onload = function () {
+  const music = document.getElementById("bg-music");
+
+  music.volume = 1; // full volume
+  music.play().catch(() => {});
+
+  // 30 sec apram fade start
+  setTimeout(() => {
+    fadeOut(music);
+  }, 30000);
+};
+
+// fade out function
+function fadeOut(audio) {
+  let fadeInterval = setInterval(() => {
+    if (audio.volume > 0.05) {
+      audio.volume -= 0.05; // slow reduce
+    } else {
+      audio.volume = 0;
+      audio.pause();
+      audio.currentTime = 0;
+      clearInterval(fadeInterval);
+    }
+  }, 200); // speed control (increase = slower fade)
+}
+</script>
+<script>
+document.addEventListener("click", function(e) {
+
+  for (let i = 0; i < 6; i++) { // number of hearts
+    const heart = document.createElement("div");
+
+    heart.innerHTML = "😘";
+    heart.style.position = "absolute";
+    heart.style.left = e.pageX + "px";
+    heart.style.top = e.pageY + "px";
+    heart.style.fontSize = (30 + Math.random() * 30) + "px"; // BIG hearts
+    heart.style.pointerEvents = "none";
+    heart.style.transition = "all 1s ease-out";
+
+    document.body.appendChild(heart);
+
+    setTimeout(() => {
+      heart.style.transform = `translate(${(Math.random()-0.5)*200}px, -200px) scale(1.5)`;
+      heart.style.opacity = "0";
+    }, 50);
+
+    setTimeout(() => {
+      heart.remove();
+    }, 1000);
+  }
+
+});
+</script>
+<script>
+function goToPage3() {
+  document.getElementById("page2").style.display = "none";
+  document.getElementById("page3").style.display = "block";
+}
+
+function blowCandle() {
+  document.getElementById("flame").style.display = "none";
+  alert("Make a wish bbby 💖✨");
+}
+</script>
+<script>
+// go to page3
+function goToPage3() {
+  document.getElementById("page2").style.display = "none";
+  document.getElementById("page3").style.display = "block";
+}
+
+// confetti animation
+function cutCake() {
+  startConfetti();
+  alert("Make a wish bbby 💖✨");
+}
+
+// simple confetti
+function startConfetti() {
+  const canvas = document.getElementById("confetti");
+  const ctx = canvas.getContext("2d");
+
+  canvas.width = window.innerWidth;
+  canvas.height = window.innerHeight;
+
+  let pieces = [];
+
+  for (let i = 0; i < 100; i++) {
+    pieces.push({
+      x: Math.random() * canvas.width,
+      y: Math.random() * canvas.height,
+      size: Math.random() * 10 + 5,
+      speed: Math.random() * 3 + 2
+    });
+  }
+
+  function draw() {
+    ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+    pieces.forEach(p => {
+      ctx.fillStyle = "pink";
+      ctx.fillRect(p.x, p.y, p.size, p.size);
+      p.y += p.speed;
+
+      if (p.y > canvas.height) p.y = 0;
+    });
+
+    requestAnimationFrame(draw);
+  }
+
+  draw();
+}
+</script>
+
+</body>
+</html>
